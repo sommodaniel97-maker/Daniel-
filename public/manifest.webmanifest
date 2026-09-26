@@ -1,0 +1,11 @@
+{
+  "name": "AGRONOVA — Gestion d’élevage",
+  "short_name": "AGRONOVA",
+  "description": "Pilotez votre élevage de poulets de chair.",
+  "lang": "fr-CM",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0b2d4f",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
